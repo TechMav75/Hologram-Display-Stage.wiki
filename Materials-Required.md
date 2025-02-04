@@ -1,0 +1,19 @@
+## Materials Required ##
+ - 2kg of filament
+   - I used ABS and needed about 1kg of filament. PLA will need a little over 1kg.
+ - 1.75mm diameter drill bit
+   - I use filament pins to align the upper and lower parts of the display area.
+ - Piece of lexan, acrylic, or plexiglass, 165mm x 255mm x2mm thick
+   - The longer dimension is not as critical. You can test fit to make sure it fits properly later.
+ - Piece of rear-projection film
+   - This can be purchased from Amazon You need an A4 sized piece,  in clear.
+   - I used [this](https://www.amazon.com/dp/B07QX6PZWT)
+ - Squeegee to apply the film with
+ - Optional: Musou Black paint
+   - This is used to arken the stage and reduce reflections. It is optional, however if you do choose to use it, it is best applied with an airbrush, and adequate PPE (respirator at a minimum)
+ - Four M3x10mm screws.
+   - This is to connect the upper rear support to the lower stage, using the coupler.
+ - First surface mirror 85mm x 60mm
+   - I purchased an 85 x 100 mirror from AliExpress and cut it down with a glass cutter.
+ - Short throw projector
+   - I used an AAXA SLC450
